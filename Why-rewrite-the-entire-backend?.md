@@ -1,0 +1,8 @@
+It might seem odd as to why we have rewritten the entire backend. Why not continue to build or fix the last one
+
+There are two main reasons for this rebuild:
+1. The old backend was written in Elixir and was hard to maintain for new developers. Since the project group is replaced every year each team has to get familiar with the structure of a Pheonix project. Elixir is a great language but it lacks some features that makes it hard to use with a team like this. For example Elixir does not offer any type safety which makes it hard to find simple errors down the chain when modifying something. I chose C# and ASP.NET as the new foundation as I think most students find C# familiar from Java courses and it has great support by tooling such as Visual Studio, VSCode and dotnet if you want to run it without an IDE.
+
+2. The scope of the project has changed. In the beginning, the idea was that this project should be a very generic platform that all schools or faculites could use. This is a cool idea but a bit unrealistic since we can't provide support for everybody and really only have capacity for our fair at the moment. Because of this, we have chosen to narrow down the scope to only cover our needs.
+
+The old system was getting hard to maintain and I hope that this effort will not be wasted as future project groups continue the work. It will hopefully be easier to update and to deploy and extend.
