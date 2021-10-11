@@ -1,9 +1,10 @@
 No automatic seeding is done in the development environment yet so we have to do it manually. We should probably add it as it is not a big change but the manual approach is quite nice since you get good overview of the database and makes it easy to reset the database if needed. If we move the seeding to the app itself we get the benefits of type safety and don't have to update this page though.
 
-First you need to migrate the database to the latest version. If you are unsure if you have already done it you can always repeat this step since it does nothing if you are already at the latest. In Visual Studio, open the "Package Manager Console" view and run the following command:
+First you need to migrate the database to the latest version. If you are unsure if you have already done it you can always repeat this step since it does nothing if you are already at the latest. In Visual Studio, open the "Developer Console" view and run the following command:
 
 ```PowerShell
-Update-Database
+dotnet tool restore
+dotnet ef database update
 ```
 
 All tables and relations should now have been created in the database. The next step will seed it.
