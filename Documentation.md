@@ -1,3 +1,12 @@
+# Overall Architecture
+**Model:** The tables of the db.
+
+**Repository:** Queries the model.
+
+**Controller:** Recieves http-requests and responds with a DTO by gather relevant data and transform it through corresponding repository and DTO. 
+
+**DTO:** Converts the result from the repository queries to a DataTransferableObject mainly as a prevention to data leakage. 
+
 # Relations of the Models
 
 ## ER-Diagram
