@@ -54,3 +54,8 @@ dotnet run
 ```
 
 You could also run it from the root folder by appending `--project Nexpo` but it is quite convenient to not have to append that if you want to create database migrations or do other things.
+
+## Visualize DBeaver
+1. Run previous command for running database in docker without Docker Desktop.
+2. Download DBeaver https://dbeaver.io/download/
+3. Connect to open postgres connection with settings Postgresql and default 5432 default port. db_name, user, password as nexpo
