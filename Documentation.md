@@ -7,6 +7,11 @@
 
 **DTO:** Converts the result from the repository queries to a DataTransferableObject mainly as a prevention to data leakage. 
 
+More resources: 
+[Architecting-Modern-Web-Applications-with-ASP.NET-Core-and-Azure.pdf](https://github.com/careerfairsystems/nexpo-backend-nova/files/9549955/Architecting-Modern-Web-Applications-with-ASP.NET-Core-and-Azure.pdf)
+
+[NET-Microservices-Architecture-for-Containerized-NET-Applications.pdf](https://github.com/careerfairsystems/nexpo-backend-nova/files/9549957/NET-Microservices-Architecture-for-Containerized-NET-Applications.pdf)
+
 # Relations of the Models
 
 ## ER-Diagram
