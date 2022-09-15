@@ -59,3 +59,13 @@ You could also run it from the root folder by appending `--project Nexpo` but it
 1. Run previous command for running database in docker without Docker Desktop.
 2. Download DBeaver https://dbeaver.io/download/
 3. Connect to open postgres connection with settings Postgresql and default 5432 default port. db_name, user, password as nexpo
+
+# Testing
+
+No matter the chosen setup method, it´s required to start an external database server before running the tests for them to pass. This is due to some tests utilizing black-box testing through testing against the controllers. 
+
+**NOTE:** Running docker-compose in Visual Studio and then the tests do for some reason not work, even though it creates and starts the postgres container. Try instead to run the the shell command which creates a separate container for testing: 
+```
+docker run -d --name nexpo_database -p 5432:5432 -e POSTGRES_USER=nexpo -e POSTGRES_PASSWORD=nexpo postgres:14
+```
+
