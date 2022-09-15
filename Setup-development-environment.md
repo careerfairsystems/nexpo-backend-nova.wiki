@@ -60,7 +60,7 @@ You could also run it from the root folder by appending `--project Nexpo` but it
 2. Download DBeaver https://dbeaver.io/download/
 3. Connect to open postgres connection with settings Postgresql and default 5432 default port. db_name, user, password as nexpo
 
-# Testing
+# Setup Test Environment
 
 No matter the chosen setup method, it´s required to start an external database server before running the tests for them to pass. This is due to some tests utilizing black-box testing through testing against the controllers. 
 
