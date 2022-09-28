@@ -21,4 +21,5 @@ _
 _All this is ofcourse dependent on that the univerities want to allow you to use them to authenticate users._
 Source: https://stackoverflow.com/questions/69096231/how-to-integrate-sso-with-a-university
 
+examples of library: https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2
 frontend: https://developer.okta.com/blog/2020/10/23/how-to-authenticate-with-saml-in-aspnet-core-and-csharp
