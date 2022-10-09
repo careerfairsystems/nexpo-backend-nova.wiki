@@ -23,25 +23,32 @@ Source: https://stackoverflow.com/questions/69096231/how-to-integrate-sso-with-a
 
 examples of library: https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2
 frontend: https://developer.okta.com/blog/2020/10/23/how-to-authenticate-with-saml-in-aspnet-core-and-csharp
+
+
 ------------------------------------------------------------------------------
 
-## Frontend ##
+## Frontend
 Can roughly be used like this.
-`export const environment = {`
-  `production: false,`
-  `samlSsoUrl: 'http://localhost:64978/api/Saml/InitiateSingleSignOn?returnurl=http://localhost:4200',`
-  `samlSloUrl: 'http://localhost:64978/api/Saml/InitiateSingleLogout?returnurl=http://localhost:4200',`
-  `samlAuthUrl: 'http://localhost:64978/api/Authorization',`
-  `apiUrl: 'http://localhost:64978/api',`
-`}`
+```
+export const environment = {
+  production: false,
+  samlSsoUrl: 'http://localhost:64978/api/Saml/InitiateSingleSignOn?returnurl=http://localhost:4200',
+  samlSloUrl: 'http://localhost:64978/api/Saml/InitiateSingleLogout?returnurl=http://localhost:4200',
+  samlAuthUrl: 'http://localhost:64978/api/Authorization',
+  apiUrl: 'http://localhost:64978/api',
+}
 
-`<div *ngIf="isSignedIn">`
-            `<span id="your-name">Welcome, {{fullName}}</span>`
-            `<a [href]="ssoSignOutUrl" >Logout</a>   `
+<div *ngIf="isSignedIn">
+            <span id="your-name">Welcome, {{fullName}}</span>
+            <a [href]="ssoSignOutUrl" >Logout</a>   
 
-  `<a [href]="ssoSignOnUrl" *ngIf="!isSignedIn" mat-flat-button color="primary">SSO to the Identity Provider</a>`
-  `<div id="signed-in" *ngIf="isSignedIn">You are signed in!</div>`
-`</div>`
+  <a [href]="ssoSignOnUrl" *ngIf="!isSignedIn" mat-flat-button color="primary">SSO to the Identity Provider</a>
+  <div id="signed-in" *ngIf="isSignedIn">You are signed in!</div>
+</div>
+
+
+```
+
 
 
 Need to wait till it's on production to see proper response. So we can fetch attributes and return existing user/register new one.
