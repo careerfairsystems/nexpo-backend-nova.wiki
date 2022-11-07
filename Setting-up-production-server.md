@@ -17,7 +17,7 @@ To restore the db from a backup dump, run the following shell command:
 `cat name_of_dump.sql | docker exec -i name_of_db_container psql -U nexpo`
 
 ## Generate migration-script
-To generate a script that applies migrations to the db, run the following shell command: 
+To generate a script that applies generated migrations to the db, run the following shell command: 
 
 `dotnet ef migrations script --idempotent > name_of_migration.sql`
 
