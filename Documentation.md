@@ -41,7 +41,7 @@ Current relations between the tables in the model:
 
 &nbsp; StudentSessionApplication(**Id**, Motivation, Rating, _StudentId_, _CompanyId_, _StudentSessionId_)
 
-&nbsp; Event(**Id**, Name, Description, Date, Start, End, Location, Host, Language, Capacity, TicketCount)
+&nbsp; Event(**Id**, Name, Description, Date, Start, End, Location, Host, Language, Capacity, Tickets, TicketCount)
 
 &nbsp; Ticket(**Id**, Code, PhotoOk, _EventId_, _UserId_) 
 
