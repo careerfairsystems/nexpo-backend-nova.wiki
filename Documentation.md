@@ -37,10 +37,6 @@ Current relations between the tables in the model:
 
 &nbsp; Company(**Id**, Name, Description, LogoUrl, Website, HostName, HostEmail, HostPhone)
 
-&nbsp; CompanyConnection(**Id**, Rating, Comment, _StudentId_, _CompanyId_)
-
-&nbsp; StudentSession(**Id**, Status, _StudentId_, _StudentSessionTimeslotId_, _StudentSessionApplicationId_)
-
 &nbsp; StudentSessionTimeslot(**Id**, Start, End, Location, _StudentSessionId_, _CompanyId_)
 
 &nbsp; StudentSessionApplication(**Id**, Motivation, Rating, _StudentId_, _CompanyId_, _StudentSessionId_)
