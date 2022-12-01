@@ -25,7 +25,8 @@ The overall architecture can currently be split into 6 components with different
 # Relations between Model tables
 
 ## ER-Diagram
-![ER-backend](https://user-images.githubusercontent.com/71351920/205116779-c7a79944-d5a5-4610-b982-2e026e002b8d.png)
+![ER-backend drawio](https://user-images.githubusercontent.com/71351920/205117308-479f7094-d64b-40aa-b1ba-e6f81a99c90c.png)
+
 
 ## Relations
 Current relations between the tables in the model: 
