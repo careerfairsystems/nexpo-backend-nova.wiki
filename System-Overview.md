@@ -30,19 +30,19 @@ The overall architecture can currently be split into 6 components with different
 ## Relations
 Current relations between the tables in the model: 
 
-&nbsp; User(**Id**, Email, PasswordHash, Role, FirstName, LastName, PhoneNr, FoodPreferences, hasProfilePicture, hasCV, ProfilePictureUrl, _CompanyId_)
+`User(**Id**, Email, PasswordHash, Role, FirstName, LastName, PhoneNr, FoodPreferences, hasProfilePicture, hasCV, ProfilePictureUrl, _CompanyId_)`
 
-&nbsp; Student(**Id**, Programme, ResumeEnUrl, ResumeSvUrl, LinkedIn, MasterTitle, Year, _UserId_)
+`Student(**Id**, Programme, ResumeEnUrl, ResumeSvUrl, LinkedIn, MasterTitle, Year, _UserId_)`
 
-&nbsp; Company(**Id**, Name, Description, DidYouKnow, LogoUrl, Website, HostName, HostEmail, HostPhone, DesiredDegrees, DesiredProgramme, Positions, Industries)
+`Company(**Id**, Name, Description, DidYouKnow, LogoUrl, Website, HostName, HostEmail, HostPhone, DesiredDegrees, DesiredProgramme, Positions, Industries)`
 
-&nbsp; StudentSessionTimeslot(**Id**, Start, End, Location, _StudentId_, _CompanyId_)
+`StudentSessionTimeslot(**Id**, Start, End, Location, _StudentId_, _CompanyId_)`
 
-&nbsp; StudentSessionApplication(**Id**, Motivation, Status, Booked, _StudentId_, _CompanyId_)
+`StudentSessionApplication(**Id**, Motivation, Status, Booked, _StudentId_, _CompanyId_)`
 
-&nbsp; Event(**Id**, Name, Description, Date, Start, End, Location, Host, Language, Capacity, TicketCount)
+`Event(**Id**, Name, Description, Date, Start, End, Location, Host, Language, Capacity, TicketCount)`
 
-&nbsp; Ticket(**Id**, Code, PhotoOk, isConsumed, _EventId_, _UserId_) 
+`Ticket(**Id**, Code, PhotoOk, isConsumed, _EventId_, _UserId_) `
 
 
 
