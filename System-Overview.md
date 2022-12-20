@@ -25,25 +25,24 @@ The overall architecture can currently be split into 6 components with different
 # Relations between Model tables
 
 ## ER-Diagram
-![ER-backend drawio](https://user-images.githubusercontent.com/71351920/205117308-479f7094-d64b-40aa-b1ba-e6f81a99c90c.png)
-
+![ER-backend drawio (2)](https://user-images.githubusercontent.com/47223000/208705255-17f30d38-a4d5-4702-bd65-6c4a2a48e657.png)
 
 ## Relations
 Current relations between the tables in the model: 
 
-&nbsp; User(**Id**, Email, PasswordHash, Role, FirstName, LastName, PhoneNr, FoodPreferences, ProfilePictureUrl, _CompanyId_)
+&nbsp; User(**Id**, Email, PasswordHash, Role, FirstName, LastName, PhoneNr, FoodPreferences, hasProfilePicture, hasCV, ProfilePictureUrl, _CompanyId_)
 
-&nbsp; Student(**Id**, Guild, ResumeEnUrl, ResumeSvUrl, LinkedIn, MasterTitle, Year, _UserId_)
+&nbsp; Student(**Id**, Programme, ResumeEnUrl, ResumeSvUrl, LinkedIn, MasterTitle, Year, _UserId_)
 
-&nbsp; Company(**Id**, Name, Description, LogoUrl, Website, HostName, HostEmail, HostPhone)
+&nbsp; Company(**Id**, Name, Description, DidYouKnow, LogoUrl, Website, HostName, HostEmail, HostPhone, DesiredDegrees, DesiredProgramme, Positions, Industries)
 
-&nbsp; StudentSessionTimeslot(**Id**, Start, End, Location, _StudentSessionId_, _CompanyId_)
+&nbsp; StudentSessionTimeslot(**Id**, Start, End, Location, _StudentId_, _CompanyId_)
 
-&nbsp; StudentSessionApplication(**Id**, Motivation, Rating, _StudentId_, _CompanyId_, _StudentSessionId_)
+&nbsp; StudentSessionApplication(**Id**, Motivation, Status, Booked, _StudentId_, _CompanyId_)
 
-&nbsp; Event(**Id**, Name, Description, Date, Start, End, Location, Host, Language, Capacity, Tickets, TicketCount)
+&nbsp; Event(**Id**, Name, Description, Date, Start, End, Location, Host, Language, Capacity, TicketCount)
 
-&nbsp; Ticket(**Id**, Code, PhotoOk, _EventId_, _UserId_) 
+&nbsp; Ticket(**Id**, Code, PhotoOk, isConsumed, _EventId_, _UserId_) 
 
 
 
