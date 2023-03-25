@@ -3,7 +3,7 @@ Welcome to the nexpo-backend-nova wiki!
 This wiki serves as a documentation portal, where the whole Nexpo system will be described.
 
 # Table of Contents
-[Home](https://github.com/careerfairsystems/nexpo-backend-nova/wiki)
+[Introduction](https://github.com/careerfairsystems/nexpo-backend-nova/wiki)
     1. [Table of Contents](https://github.com/careerfairsystems/nexpo-backend-nova/wiki#table-of-contents)
 1. [Setup development environment](https://github.com/careerfairsystems/nexpo-backend-nova/wiki/Setup-development-environment)
     1. [Docker & Visual Studio (Recommended)](https://github.com/careerfairsystems/nexpo-backend-nova/wiki/Setup-development-environment#docker--visual-studio-recommended)
